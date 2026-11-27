@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Интерактивный сайт «Мифы о здоровье: проверено!». Разоблачаем популярные мифы о здоровье с помощью науки и фактов.">
+    <meta name="theme-color" content="#8b5cf6">
+    
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self';">
+    
+    <title>🧪 Мифы о здоровье: проверено!</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    
+    <style>
+        body{margin:0;font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,sans-serif;background:#fff;color:#1f2937}
+        .hidden{display:none!important}
+    </style>
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__content">
+                <div class="logo">
+                    <span class="logo__icon" aria-hidden="true">🧪</span>
+                    <span>Мифы о здоровье</span>
+                </div>
+                <nav class="nav" aria-label="Основная навигация">
+                    <ul class="nav__list">
+                        <li><a href="#home" class="nav__link">Главная</a></li>
+                        <li><a href="#rules" class="nav__link">Правила</a></li>
+                        <li><a href="#myths" class="nav__link">Мифы</a></li>
+                        <li><a href="#quiz" class="nav__link">Тест</a></li>
+                        <li><a href="#game" class="nav__link">Игра</a></li>
+                        <li><a href="#gallery" class="nav__link">Галерея</a></li>
+                    </ul>
+                </nav>
+                <div class="header__actions">
+                    <button class="theme-toggle" id="theme-toggle" aria-label="Переключить тему">
+                        <span class="theme-toggle__icon" id="theme-icon">🌙</span>
+                    </button>
+                    <button class="nav__toggle" aria-label="Меню" aria-expanded="false">
+                        <span></span><span></span><span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+    <section id="home" class="hero">
+            <div class="container">
+                <div class="hero__content">
+                    <span class="hero__badge">✨ Разоблачаем мифы наукой</span>
+                    <h1 class="hero__title">Мифы о здоровье:<br><span>проверено!</span></h1>
+                    <p class="hero__subtitle">Мы каждый день слышим советы о здоровье. Но какие из них правда, а какие — выдумки? Давай разберёмся вместе! Нажимай на карточки и узнавай правду 🧐</p>
+                    <a href="#myths" class="hero__cta">Начать расследование 🔍</a>
+                    <div class="hero__emoji" aria-hidden="true">🔬</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="rules" class="section">
+            <div class="container">
+                <div class="section__header reveal">
+                    <h2 class="section__title"><span class="section__icon">🌟</span> Золотые правила здоровья</h2>
+                    <p class="section__subtitle">Простые привычки, которые изменят твою жизнь к лучшему</p>
+                </div>
+                <div class="rules__grid">
+                    <article class="rule-card reveal"><div class="rule-card__icon" aria-hidden="true">😴</div><h3>Сон 7-9 часов</h3><p>Качественный сон — основа здоровья. Во сне мозг обрабатывает информацию, а тело восстанавливается.</p></article>
+                    <article class="rule-card reveal"><div class="rule-card__icon" aria-hidden="true">🏃</div><h3>Двигайся каждый день</h3><p>Минимум 30 минут активности: прогулка, танцы, спорт. Движение — это жизнь!</p></article>
+                    <article class="rule-card reveal"><div class="rule-card__icon" aria-hidden="true">🥗</div><h3>Ешь разнообразно</h3><p>Овощи, фрукты, белки, сложные углеводы. Разноцветная тарелка — залог здоровья.</p></article>
+                    <article class="rule-card reveal"><div class="rule-card__icon" aria-hidden="true">💧</div><h3>Пей воду</h3><p>Слушай свой организм. Жажда — главный сигнал. Вода лучше сладких напитков.</p></article>
+                    <article class="rule-card reveal"><div class="rule-card__icon" aria-hidden="true">🧘</div><h3>Береги нервы</h3><p>Медитация, хобби, общение с друзьями. Ментальное здоровье так же важно, как физическое.</p></article>
+                    <article class="rule-card reveal"><div class="rule-card__icon" aria-hidden="true">🩺</div><h3>Ходи к врачу</h3><p>Регулярные осмотры помогают заметить проблемы на ранней стадии. Профилактика — лучшая медицина.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section id="myths" class="section section--soft">
+            <div class="container">
+                <div class="section__header reveal">
+                    <h2 class="section__title"><span class="section__icon">🔎</span> Мифы vs Реальность</h2>
+                    <p class="section__subtitle">Нажми на карточку — и она перевернётся! Узнай, что правда, а что выдумка</p>
+                </div>
+                <div class="myths__grid" id="myths-grid"></div>
+            </div>
+        </section>
+
+        <section id="quiz" class="section section--light">
+            <div class="container">
+                <div class="section__header reveal">
+                    <h2 class="section__title"><span class="section__icon">🎯</span> Проверь себя</h2>
+                    <p class="section__subtitle">Пройди тест и узнай, насколько хорошо ты разбираешься в здоровье!</p>
+                </div>
+                <div class="quiz__container reveal">
+                    <div class="quiz__progress" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+                        <div class="quiz__progress-bar"></div>
+                    </div>
+                    <div class="quiz__question-container">
+                        <p class="quiz__question-number">Вопрос <span id="current-q">1</span> из <span id="total-q">5</span></p>
+                        <h3 class="quiz__question" id="question-text"></h3>
+                        <div class="quiz__options" id="options"></div>
+                    </div>
+                    <div class="quiz__result hidden" id="quiz-result">
+                        <div class="quiz__result-icon" id="result-icon"></div>
+                        <h3 class="quiz__result-title" id="result-title"></h3>
+                        <p class="quiz__result-text" id="result-text"></p>
+                        <p class="quiz__result-score" id="result-score"></p>
+                        <button class="btn btn--primary" id="restart-quiz">Пройти ещё раз 🔄</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="game" class="section section--soft">
+            <div class="container">
+                <div class="section__header reveal">
+                    <h2 class="section__title"><span class="section__icon">⚡</span> Миф-блиц</h2>
+                    <p class="section__subtitle">Проверь себя на скорость! У тебя 40 секунд, чтобы отличить мифы от фактов</p>
+                </div>
+                <div class="game__container reveal">
+                    <div class="game__screen game__screen--start" id="game-start">
+                        <div class="game__start-icon">⚡</div>
+                        <h3 class="game__start-title">Готов к блицу?</h3>
+                        <p class="game__start-text">Тебе будут показаны утверждения о здоровье. Твоя задача — за <strong>40 секунд</strong> определить, миф это или правда. За правильный ответ +10 очков, за ошибку −5.</p>
+                        <div class="game__start-stats">
+                            <div class="game__stat"><div class="game__stat-value" id="game-best-score">0</div><div class="game__stat-label">Твой рекорд</div></div>
+                            <div class="game__stat"><div class="game__stat-value">40</div><div class="game__stat-label">Секунд</div></div>
+                            <div class="game__stat"><div class="game__stat-value">15</div><div class="game__stat-label">Вопросов</div></div>
+                        </div>
+                        <button class="btn btn--primary game__start-btn" id="game-start-btn">Начать игру 🚀</button>
+                    </div>
+                    <div class="game__screen hidden" id="game-play">
+                        <div class="game__top-bar">
+                            <div class="game__timer"><div class="game__timer-icon">⏱️</div><div class="game__timer-value" id="game-timer">40</div></div>
+                            <div class="game__score"><div class="game__score-icon">🎯</div><div class="game__score-value" id="game-score">0</div></div>
+                            <div class="game__progress"><div class="game__progress-value" id="game-progress">1/15</div></div>
+                        </div>
+                        <div class="game__timer-bar"><div class="game__timer-bar-fill" id="game-timer-bar"></div></div>
+                        <div class="game__card" id="game-card">
+                            <div class="game__card-emoji" id="game-card-emoji">💧</div>
+                            <p class="game__card-text" id="game-card-text">Нужно пить 8 стаканов воды в день</p>
+                        </div>
+                        <div class="game__buttons">
+                            <button class="game__btn game__btn--myth" id="game-btn-myth"><span class="game__btn-icon">❌</span><span>МИФ</span></button>
+                            <button class="game__btn game__btn--fact" id="game-btn-fact"><span class="game__btn-icon">✅</span><span>ПРАВДА</span></button>
+                        </div>
+                    </div>
+                    <div class="game__screen hidden" id="game-result">
+                        <div class="game__result-icon" id="game-result-icon">🏆</div>
+                        <h3 class="game__result-title" id="game-result-title">Игра окончена!</h3>
+                        <div class="game__result-score" id="game-result-score">0 очков</div>
+                        <p class="game__result-rank" id="game-result-rank">Твоё звание: Новичок</p>
+                        <div class="game__result-stats">
+                            <div class="game__result-stat"><div class="game__result-stat-value" id="game-correct">0</div><div class="game__result-stat-label">Правильных</div></div>
+                            <div class="game__result-stat"><div class="game__result-stat-value" id="game-wrong">0</div><div class="game__result-stat-label">Ошибок</div></div>
+                            <div class="game__result-stat"><div class="game__result-stat-value" id="game-best">0</div><div class="game__result-stat-label">Рекорд</div></div>
+                        </div>
+                        <button class="btn btn--primary" id="game-restart-btn">Играть ещё раз 🔄</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="section">
+            <div class="container">
+                <div class="section__header reveal">
+                    <h2 class="section__title"><span class="section__icon">🖼️</span> Галерея здоровья</h2>
+                    <p class="section__subtitle">Нажми на картинку — и узнай научный факт, который за ней стоит</p>
+                </div>
+                <div class="gallery__grid">
+                    <figure class="gallery__item reveal" data-title="Сон — восстановление" data-fact="Во сне мозг очищается от токсинов, а гормон роста восстанавливает мышцы. Хронический недосып бьёт по иммунитету и вниманию не хуже, чем настоящая простуда.">
+                        <span class="gallery__badge" aria-hidden="true">😴</span>
+                        <img src="images/sleep.webp" alt="Иллюстрация: ребёнок спит под звёздным небом" loading="lazy" decoding="async" width="600" height="400" fetchpriority="high">
+                        <figcaption><span>😴</span> Сон — восстановление</figcaption>
+                    </figure>
+                    <figure class="gallery__item reveal" data-title="Правило радуги" data-fact="Чем больше цветов на тарелке, тем разнообразнее антиоксиданты и витамины. Красный — для сердца, зелёный — для иммунитета, фиолетовый — для памяти.">
+                        <span class="gallery__badge" aria-hidden="true">🥗</span>
+                        <img src="images/eat.webp" alt="Иллюстрация: разноцветная тарелка овощей и фруктов" loading="lazy" decoding="async" width="600" height="400">
+                        <figcaption><span>🥗</span> Правило радуги</figcaption>
+                    </figure>
+                    <figure class="gallery__item reveal" data-title="Движение — жизнь" data-fact="30 минут активности в день снижают риск депрессии примерно на 26% и тренируют сердце лучше любых таблеток. Главное — регулярность, а не рекорды.">
+                        <span class="gallery__badge" aria-hidden="true">🏃</span>
+                        <img src="images/sport.webp" alt="Иллюстрация: счастливая девушка бежит в наушниках" loading="lazy" decoding="async" width="600" height="400">
+                        <figcaption><span>🏃</span> Движение — жизнь</figcaption>
+                    </figure>
+                    <figure class="gallery__item reveal" data-title="Вода — энергия" data-fact="Обезвоживание всего на 2% ухудшает концентрацию и память. Стакан воды с утра запускает обмен веществ не хуже кофе — и без побочных эффектов.">
+                        <span class="gallery__badge" aria-hidden="true">💧</span>
+                        <img src="images/water.webp" alt="Иллюстрация: стакан воды с лимоном и мятой" loading="lazy" decoding="async" width="600" height="400">
+                        <figcaption><span>💧</span> Вода — энергия</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+    </main>
+
+ <footer class="footer">
+    <div class="container">
+        <p>Сделано с <span class="footer__heart" aria-hidden="true">❤️</span> для вашего здоровья • 2026</p>
+        <p class="footer__privacy"><a href="#privacy" id="privacy-link">Политика конфиденциальности</a></p>
+    </div>
+</footer>
+
+    <div class="privacy-modal hidden" id="privacy-modal" role="dialog" aria-modal="true" aria-label="Политика конфиденциальности">
+        <div class="privacy-modal__overlay" data-close></div>
+        <div class="privacy-modal__content">
+            <button class="privacy-modal__close" data-close aria-label="Закрыть">&times;</button>
+            <h2>Политика конфиденциальности</h2>
+            <p>Этот сайт <strong>не собирает персональные данные</strong> пользователей. Весь интерактив (тесты, игра, чат-бот) работает полностью в браузере.</p>
+            <p>Данные сохраняются только локально в вашем браузере через <code>localStorage</code> (настройки темы, рекорд игры). Вы можете очистить их в любой момент через настройки браузера.</p>
+            <p>Сайт не использует cookies, аналитику, трекеры и не передаёт данные третьим лицам.</p>
+        </div>
+    </div>
+
+    <div class="lightbox hidden" id="lightbox" role="dialog" aria-modal="true" aria-label="Факт о здоровье">
+        <div class="lightbox__overlay" data-close></div>
+        <div class="lightbox__content">
+            <button class="lightbox__close" data-close aria-label="Закрыть">&times;</button>
+            <img id="lightbox-img" src="" alt="">
+            <h3 id="lightbox-title"></h3>
+            <p id="lightbox-fact"></p>
+        </div>
+    </div>
+
+    <div class="myth-modal hidden" id="myth-modal" role="dialog" aria-modal="true" aria-label="Миф и реальность">
+        <div class="myth-modal__overlay" data-close></div>
+        <div class="myth-modal__content">
+            <button class="myth-modal__close" data-close aria-label="Закрыть">&times;</button>
+            <div class="myth-modal__body" id="myth-modal-body"></div>
+        </div>
+    </div>
+
+    <div class="chatbot" id="chatbot">
+        <button class="chatbot__trigger" id="chatbot-trigger" aria-label="Открыть помощника">?</button>
+        <div class="chatbot__tooltip">Появился вопрос? Я помогу!</div>
+        <div class="chatbot__window" id="chatbot-window" role="dialog" aria-label="Диалог с помощником">
+            <div class="chatbot__header">
+                <div class="chatbot__avatar" aria-hidden="true">🤖</div>
+                <div class="chatbot__header-info"><h4>Здоровчик</h4><p>● Онлайн</p></div>
+            </div>
+            <div class="chatbot__messages" id="chatbot-messages">
+                <div class="chatbot__message chatbot__message--bot">
+                    <div class="chatbot__bubble">Привет! 👋 Я Здоровчик — твой помощник по здоровью. Выбери тему, которая тебя интересует:</div>
+                </div>
+            </div>
+            <div class="chatbot__quick-replies" id="chatbot-replies"></div>
+        </div>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
